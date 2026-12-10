@@ -1,0 +1,21 @@
+[package]
+name = "rust-template"
+version = "0.0.0-develop"
+authors = ["fg51 <zknsftk1msrk@gmail.com>"]
+edition = "2024"
+publish = false
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+dialoguer = { version = "0.12", features = ["fuzzy-select"] }
+indicatif = "0.18"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[lints.clippy]
+bool_comparison = "allow"
+collapsible_if = "allow"
